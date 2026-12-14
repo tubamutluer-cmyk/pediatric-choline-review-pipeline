@@ -1,0 +1,10 @@
+output/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+~$*.xlsx
+
+# Keep real extraction data and review-specific configs out of the repository
+data/
+*.local.json

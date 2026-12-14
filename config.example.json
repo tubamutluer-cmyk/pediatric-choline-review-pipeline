@@ -1,0 +1,8 @@
+{
+  "scope_exclusions": {
+    "example_c_2020_asd": "Example: excluded after final scope check (population outside review scope)."
+  },
+  "protocol_only_authors": [
+    "example e 2024"
+  ]
+}
